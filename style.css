@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    margin: 30px;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cities {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    width: 210px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px lightgray;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card img {
+    width: 60px;
+}
+
+.remove {
+    background-color: #e53935;
+}
+
+#error {
+    color: red;
+}
